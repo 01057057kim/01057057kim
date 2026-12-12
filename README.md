@@ -1,34 +1,11 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cabin&weight=500&size=30&duration=2000&pause=1000&color=A1EEBD&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+Profile!;I'm+Kim+%F0%9F%98%84">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cabin&weight=500&size=30&duration=2000&pause=1000&color=A1EEBD&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+Profile!;I'm+Kim+%F0%9F%98%84" alt="Welcome to my GitHub profile! I'm Kim">
 </p>
 
 <p align="center">
-  <img align="center" alt="cat typing" width=200px src="./assets/cat-computer.gif" >
+  <img alt="cat typing" width="200" src="./assets/cat-computer.gif">
 </p>
 
-## ⭐About me :
-- I'm a student learning to build websites. I’m good at using HTML and CSS, and improving in JavaScript. Currently exploring Vue.js, Express js and MongoDB for dynamic web development.
-- Pursuing a degree in computer science, with hands-on experience through web projects.
-- Aiming to become a professional front-end developer or back-end developer.
-- Compiling my projects on GitHub to showcase my development journey and skills.
+Frontend developer. I build websites and tools with Vue.js, WordPress, and Python. I speak Indonesian, Mandarin, and English.
 
-
-## 🛠️Languages :
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,vue,tailwind,express,mongodb,github,git,&perline=4)](https://skillicons.dev)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=01057057kim&layout=compact)
-
-<!--
-**01057057kim/01057057kim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![HTML, CSS, JavaScript, Vue, Tailwind, WordPress, Python, FastAPI, Express, MongoDB, Docker, Git](https://skillicons.dev/icons?i=html,css,js,vue,tailwind,wordpress,py,fastapi,express,mongodb,docker,git)
